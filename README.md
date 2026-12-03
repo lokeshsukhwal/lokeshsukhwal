@@ -9,7 +9,7 @@
 <h3 align="center">☁️ DevOps &amp; Cloud Engineer | AWS • Kubernetes • Terraform • CI/CD</h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=650&lines=AWS+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+CI%2FCD;I+build%2C+automate+and+run+cloud+infrastructure;Infrastructure+as+Code+%7C+Containers+%7C+Observability;From+commit+to+production%2C+automated+%F0%9F%9A%80" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF9900&center=true&vCenter=true&width=850&lines=AWS+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+CI%2FCD;I+build%2C+automate+and+run+cloud+infrastructure;Infrastructure+as+Code+%7C+Containers+%7C+Observability;From+commit+to+production%2C+automated+%F0%9F%9A%80" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
