@@ -1,5 +1,8 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lokesh%20Sukhwal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=DevOps%20%26%20Cloud%20Engineer&descAlignY=58&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" />
+
+<h1 align="center">Hi 👋, I'm Lokesh Sukhwal</h1>
+<h3 align="center">☁️ DevOps &amp; Cloud Engineer | AWS • Kubernetes • Terraform • CI/CD</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=650&lines=AWS+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+CI%2FCD;I+build%2C+automate+and+run+cloud+infrastructure;Infrastructure+as+Code+%7C+Containers+%7C+Observability;From+commit+to+production%2C+automated+%F0%9F%9A%80" alt="Typing SVG" /></a>
@@ -79,21 +82,15 @@ open_to: DevOps / Cloud Engineer roles
 
 ## 📌 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/lokeshsukhwal/hisaab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokeshsukhwal&repo=hisaab&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/lokeshsukhwal/querymate_ai-chatbot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokeshsukhwal&repo=querymate_ai-chatbot&theme=tokyonight&hide_border=true" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/lokeshsukhwal/springboot-jenkins"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokeshsukhwal&repo=springboot-jenkins&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/lokeshsukhwal/vscode-setup"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokeshsukhwal&repo=vscode-setup&theme=tokyonight&hide_border=true" /></a>
-</p>
+| Project | What it is | Tech |
+|---|---|---|
+| [**Hisaab**](https://github.com/lokeshsukhwal/hisaab) | Automatic expense tracker that reads bank SMS to log spends & income | TypeScript |
+| [**QueryMate AI Chatbot**](https://github.com/lokeshsukhwal/querymate_ai-chatbot) | Self-hosted AI chatbot for CRM data — natural-language to SQL | Python, FastAPI, React |
+| [**Spring Boot + Jenkins**](https://github.com/lokeshsukhwal/springboot-jenkins) | CI/CD pipeline that builds and tests a Spring Boot app with Jenkins | Java, Jenkins, Maven |
+| [**Kafka with Spring Boot**](https://github.com/lokeshsukhwal/KafkaWithSpringboot) | Event-driven messaging between services using Apache Kafka | Java, Kafka |
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lokeshsukhwal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshsukhwal&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=lokeshsukhwal&theme=tokyonight&hide_border=true" />
 </p>
