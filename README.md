@@ -1,6 +1,10 @@
 <!-- Header -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" />
 
+<p align="center">
+  <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="400" alt="Developer coding" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Lokesh Sukhwal</h1>
 <h3 align="center">☁️ DevOps &amp; Cloud Engineer | AWS • Kubernetes • Terraform • CI/CD</h3>
 
