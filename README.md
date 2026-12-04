@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" />
+<img width="100%" src="./assets/header.svg" alt="Lokesh Sukhwal — DevOps · Cloud · Automation" />
 
 <p align="center">
   <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="400" alt="Developer coding" />
@@ -104,4 +104,4 @@ open_to: DevOps / Cloud Engineer roles
 I'm open to **DevOps & Cloud Engineer** opportunities and always happy to talk about AWS, Kubernetes, Terraform and automation.
 📫 Reach me at **techlokesh@yahoo.com** or on [LinkedIn](https://linkedin.com/in/lokesh-sukhwal).
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" />
+<img width="100%" src="./assets/footer.svg" alt="CI/CD pipeline: commit, build, test, deploy" />

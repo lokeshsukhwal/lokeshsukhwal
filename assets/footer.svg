@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16303d"/>
+      <stop offset="0.45" stop-color="#0f2027"/>
+      <stop offset="1" stop-color="#04060d"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" x2="1">
+      <stop offset="0" stop-color="#FF9900" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FF9900" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect width="1200" height="170" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <rect width="1200" height="170" fill="url(#bg)"/>
+
+    <text x="600" y="38" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="8" fill="#9fc3d6">THANKS FOR VISITING  ·  HAPPY DEPLOYING</text>
+
+    <!-- pipeline track -->
+    <line x1="150" y1="92" x2="1080" y2="92" stroke="#1f4252" stroke-width="4" stroke-linecap="round"/>
+    <line x1="150" y1="92" x2="1080" y2="92" stroke="#FF9900" stroke-width="4" stroke-linecap="round" stroke-dasharray="930" stroke-dashoffset="930">
+      <animate attributeName="stroke-dashoffset" values="930;0;0;930" keyTimes="0;0.8;0.96;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.8;0.96;1" dur="5s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- stages: lit when the build packet reaches them -->
+    <g text-anchor="middle" font-size="13" font-weight="700" letter-spacing="3">
+      <g>
+        <circle cx="210" cy="92" r="15" fill="#0f2027" stroke="#2c5364" stroke-width="3">
+          <animate attributeName="stroke" values="#2c5364;#2c5364;#FF9900;#FF9900;#2c5364" keyTimes="0;0.05;0.07;0.96;1" dur="5s" repeatCount="indefinite"/>
+        </circle>
+        <text x="210" y="136" fill="#6f8fa0">COMMIT<animate attributeName="fill" values="#6f8fa0;#6f8fa0;#ffffff;#ffffff;#6f8fa0" keyTimes="0;0.05;0.07;0.96;1" dur="5s" repeatCount="indefinite"/></text>
+      </g>
+      <g>
+        <circle cx="480" cy="92" r="15" fill="#0f2027" stroke="#2c5364" stroke-width="3">
+          <animate attributeName="stroke" values="#2c5364;#2c5364;#FF9900;#FF9900;#2c5364" keyTimes="0;0.28;0.30;0.96;1" dur="5s" repeatCount="indefinite"/>
+        </circle>
+        <text x="480" y="136" fill="#6f8fa0">BUILD<animate attributeName="fill" values="#6f8fa0;#6f8fa0;#ffffff;#ffffff;#6f8fa0" keyTimes="0;0.28;0.30;0.96;1" dur="5s" repeatCount="indefinite"/></text>
+      </g>
+      <g>
+        <circle cx="750" cy="92" r="15" fill="#0f2027" stroke="#2c5364" stroke-width="3">
+          <animate attributeName="stroke" values="#2c5364;#2c5364;#FF9900;#FF9900;#2c5364" keyTimes="0;0.51;0.53;0.96;1" dur="5s" repeatCount="indefinite"/>
+        </circle>
+        <text x="750" y="136" fill="#6f8fa0">TEST<animate attributeName="fill" values="#6f8fa0;#6f8fa0;#ffffff;#ffffff;#6f8fa0" keyTimes="0;0.51;0.53;0.96;1" dur="5s" repeatCount="indefinite"/></text>
+      </g>
+      <g>
+        <circle cx="1020" cy="92" r="15" fill="#0f2027" stroke="#2c5364" stroke-width="3">
+          <animate attributeName="stroke" values="#2c5364;#2c5364;#22e58b;#22e58b;#2c5364" keyTimes="0;0.74;0.76;0.96;1" dur="5s" repeatCount="indefinite"/>
+          <animate attributeName="fill" values="#0f2027;#0f2027;#0d3b2a;#0d3b2a;#0f2027" keyTimes="0;0.74;0.76;0.96;1" dur="5s" repeatCount="indefinite"/>
+        </circle>
+        <path d="M1013 92 l5 5 l9 -10" fill="none" stroke="#22e58b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.76;0.78;0.96;1" dur="5s" repeatCount="indefinite"/>
+        </path>
+        <text x="1020" y="136" fill="#6f8fa0">DEPLOY<animate attributeName="fill" values="#6f8fa0;#6f8fa0;#22e58b;#22e58b;#6f8fa0" keyTimes="0;0.74;0.76;0.96;1" dur="5s" repeatCount="indefinite"/></text>
+      </g>
+    </g>
+
+    <!-- the build packet -->
+    <g filter="url(#glow)">
+      <rect x="-60" y="89" width="60" height="6" rx="3" fill="url(#trail)">
+        <animate attributeName="x" values="90;1020;1020;90" keyTimes="0;0.8;0.96;1" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8;0.82;1" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="150" cy="92" r="7" fill="#ffd27a">
+        <animate attributeName="cx" values="150;1080;1080;150" keyTimes="0;0.8;0.96;1" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8;0.82;1" dur="5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+</svg>
