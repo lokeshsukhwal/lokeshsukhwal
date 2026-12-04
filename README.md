@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="./assets/header.svg" alt="Lokesh Sukhwal — DevOps · Cloud · Automation" />
+<img width="100%" src="./assets/banner.svg" alt="Lokesh Sukhwal — DevOps · Cloud · Automation" />
 
 <p align="center">
   <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="400" alt="Developer coding" />
