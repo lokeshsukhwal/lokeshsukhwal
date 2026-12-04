@@ -6,10 +6,10 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Lokesh Sukhwal</h1>
-<h3 align="center">☁️ DevOps &amp; Cloud Engineer | AWS • Kubernetes • Terraform • CI/CD</h3>
+<h3 align="center">☁️ DevOps &amp; Cloud Engineer | Multi-Cloud (AWS • Azure • GCP) • Kubernetes • Terraform • CI/CD</h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF9900&center=true&vCenter=true&width=850&lines=AWS+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+CI%2FCD;I+build%2C+automate+and+run+cloud+infrastructure;Infrastructure+as+Code+%7C+Containers+%7C+Observability;From+commit+to+production%2C+automated+%F0%9F%9A%80" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF9900&center=true&vCenter=true&width=850&lines=AWS+%E2%80%A2+Azure+%E2%80%A2+GCP+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+CI%2FCD;I+build%2C+automate+and+run+cloud+infrastructure;Infrastructure+as+Code+%7C+Containers+%7C+Observability;From+commit+to+production%2C+automated+%F0%9F%9A%80" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **DevOps & Cloud Engineer** from Udaipur, India 🇮🇳. I design, automate and run reliable cloud infrastructure on **AWS** — turning manual deployments into repeatable pipelines and clicks in a console into version-controlled code.
+I'm a **DevOps & Cloud Engineer** from Udaipur, India 🇮🇳. I design, automate and run reliable cloud infrastructure across **AWS, Azure and GCP** — turning manual deployments into repeatable pipelines and clicks in a console into version-controlled code.
 
 My background is in full-stack development (Java, Spring Boot, React), so I understand the applications I ship, not just the servers they run on.
 
@@ -32,8 +32,9 @@ My background is in full-stack development (Java, Spring Boot, React), so I unde
 name: Lokesh Sukhwal
 role: DevOps & Cloud Engineer
 location: Udaipur, Rajasthan, India
-cloud: [AWS]
+cloud: [AWS, Azure, GCP]
 focus:
+  - Multi-Cloud (AWS, Azure, GCP)
   - Infrastructure as Code (Terraform)
   - Containers & Orchestration (Docker, Kubernetes / EKS)
   - CI/CD (GitHub Actions, Jenkins)
@@ -47,7 +48,7 @@ open_to: DevOps / Cloud Engineer roles
 
 **☁️ Cloud & Infrastructure as Code**
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,terraform,linux,nginx&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,linux,nginx&theme=dark" />
 </p>
 
 **🐳 Containers & Orchestration**
@@ -78,6 +79,7 @@ open_to: DevOps / Cloud Engineer roles
 ## 🚀 What I Do
 
 - ⚙️ **Automate infrastructure** — provision AWS resources (VPC, EC2, S3, IAM, RDS) with Terraform
+- 🌐 **Work multi-cloud** — deploy and manage workloads across AWS, Azure and GCP
 - 🔁 **Build CI/CD pipelines** — build, test and deploy on every push with GitHub Actions & Jenkins
 - 🐳 **Containerize applications** — Docker images and Kubernetes deployments for Java & Node apps
 - 🐧 **Manage Linux servers** — Nginx, systemd, shell scripting and troubleshooting
@@ -101,7 +103,7 @@ open_to: DevOps / Cloud Engineer roles
 
 ## 🤝 Let's Connect
 
-I'm open to **DevOps & Cloud Engineer** opportunities and always happy to talk about AWS, Kubernetes, Terraform and automation.
+I'm open to **DevOps & Cloud Engineer** opportunities and always happy to talk about AWS, Azure, GCP, Kubernetes, Terraform and automation.
 📫 Reach me at **techlokesh@yahoo.com** or on [LinkedIn](https://linkedin.com/in/lokesh-sukhwal).
 
 <img width="100%" src="./assets/footer.svg" alt="CI/CD pipeline: commit, build, test, deploy" />
